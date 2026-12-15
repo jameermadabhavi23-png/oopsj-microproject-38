@@ -1,0 +1,33 @@
+==================================
+    EMPLOYEE HIERARCHY PAYROLL
+==================================
+
+----------------------------------
+Employee ID: 101
+Employee Name: Rahul
+Designation: Manager
+Basic Salary: 50000.0
+Bonus: 10000.0
+Total Salary: 60000.0
+----------------------------------
+
+----------------------------------
+Employee ID: 102
+Employee Name: Aman
+Designation: Developer
+Hourly Rate: 500.0
+Hours Worked: 160
+Total Salary: 80000.0
+----------------------------------
+
+----------------------------------
+Employee ID: 103
+Employee Name: Sameer
+Designation: Intern
+Monthly Stipend: 15000.0
+Total Salary: 15000.0
+----------------------------------
+
+==================================
+Total Employee Payroll: 155000.0
+==================================
